@@ -2,12 +2,14 @@ name: Build
 
 on:
   push:
+    branches: [main]
 
 jobs:
 
   package:
     name: Build API Docs
     runs-on: ubuntu-22.04
+    environment: github-pages
 
     permissions:
       pages: write
