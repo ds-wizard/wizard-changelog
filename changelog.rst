@@ -1,6 +1,35 @@
 Changelog
 *********
 
+.. _v5.1:
+
+5.1
+===
+
+* *Planned release: 1 December 2026*
+
+* **Features:**
+
+  * Added the option to rename Projects, Knowledge Model Editors and Document Template Editors directly from the page title
+  * Improved connection recovery while editing Projects and Knowledge Models
+  * Added deleted list items to Project version history
+
+* **Bugfixes:**
+
+  * Fixed document generation hanging after a Pandoc timeout
+  * Fixed inconsistent actions when an update is available from the Registry
+  * Fixed inline images in Markdown
+  * Fixed editable integration controls appearing in read-only questionnaires
+  * Fixed importing cURL commands with long options such as ``--data``
+  * Fixed empty cURL imports clearing an existing request
+  * Fixed missing validation feedback for invalid Document Template IDs
+  * Fixed missing validation when saving a Project version without a name
+  * Fixed upload dialogs becoming unusable after submitting without a file
+  * Fixed a pending list search sending users back to the list after opening an item
+  * Fixed keyboard navigation in the Comments and Editor Notes panels and in mode switches
+  * Fixed the empty translation message for Knowledge Models and Document Templates
+  * Fixed long plugin descriptions displacing the Settings button
+
 .. _v5.0.2-frontend:
 
 5.0.2 (frontend)
