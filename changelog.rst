@@ -1,12 +1,145 @@
 Changelog
 *********
 
+.. _v5.1.3-tools:
+
+5.1.3 (tools)
+=============
+
+* *Release: 25 December 2026*
+
+* **Security:**
+
+  * Security improvements and hardening
+
+.. _v5.1.7-backend:
+
+5.1.7 (backend)
+===============
+
+* *Release: 21 December 2026*
+
+* **Bugfixes:**
+
+  * No visible changes to users
+
+.. _v5.1.6-backend:
+
+5.1.6 (backend)
+===============
+
+* *Release: 18 December 2026*
+
+* **Bugfixes:**
+
+  * No visible changes to users
+
+.. _v5.1.5-backend:
+
+5.1.5 (backend)
+===============
+
+* *Release: 17 December 2026*
+
+* **Features:**
+
+  * Added support for default AWS credentials (e.g. an IAM role) for S3 when no keys are configured
+
+.. _v5.1.2-tools:
+
+5.1.2 (tools)
+=============
+
+* *Release: 17 December 2026*
+
+* **Features:**
+
+  * Added support for default AWS credentials (e.g. an IAM role) for S3 and Amazon SES when no keys are configured
+
+.. _v5.1.4-backend:
+
+5.1.4 (backend)
+===============
+
+* *Release: 16 December 2026*
+
+* **Bugfixes:**
+
+  * No visible changes to users
+
+.. _v5.1.1-tools:
+
+5.1.1 (tools)
+=============
+
+* *Release: 16 December 2026*
+
+* **Security:**
+
+  * Fixed vulnerability CVE-2026-58016
+  * Fixed vulnerability CVE-2026-4738
+
+.. _v5.1.3-backend:
+
+5.1.3 (backend)
+===============
+
+* *Release: 15 December 2026*
+
+* **Bugfixes:**
+
+  * No visible changes to users
+
+.. _v5.1.2-backend:
+
+5.1.2 (backend)
+===============
+
+* *Release: 9 December 2026*
+
+* **Bugfixes:**
+
+  * Fixed publishing patch updates to older Document Template minor versions
+
+.. _v5.1.2-frontend:
+
+5.1.2 (frontend)
+================
+
+* *Release: 7 December 2026*
+
+* **Bugfixes:**
+
+  * Fixed publishing a new version of an older Document Template from the editor
+
+.. _v5.1.1-backend:
+
+5.1.1 (backend)
+===============
+
+* *Release: 7 December 2026*
+
+* **Bugfixes:**
+
+  * Fixed publishing a new version of an older Document Template from the editor
+
+.. _v5.1.1-frontend:
+
+5.1.1 (frontend)
+================
+
+* *Release: 4 December 2026*
+
+* **Bugfixes:**
+
+  * No visible changes to users
+
 .. _v5.1:
 
 5.1
 ===
 
-* *Planned release: 1 December 2026*
+* *Release: 2 December 2026*
 
 * **Features:**
 
@@ -29,6 +162,164 @@ Changelog
   * Fixed keyboard navigation in the Comments and Editor Notes panels and in mode switches
   * Fixed the empty translation message for Knowledge Models and Document Templates
   * Fixed long plugin descriptions displacing the Settings button
+
+.. _v5.0.3-tools:
+
+5.0.3 (tools)
+=============
+
+* *Release: 25 December 2026*
+
+* **Security:**
+
+  * Security improvements and hardening
+
+.. _v5.0.11-backend:
+
+5.0.11 (backend)
+================
+
+* *Release: 21 December 2026*
+
+* **Bugfixes:**
+
+  * No visible changes to users
+
+.. _v5.0.10-backend:
+
+5.0.10 (backend)
+================
+
+* *Release: 18 December 2026*
+
+* **Bugfixes:**
+
+  * No visible changes to users
+
+.. _v5.0.9-backend:
+
+5.0.9 (backend)
+===============
+
+* *Release: 17 December 2026*
+
+* **Features:**
+
+  * Added support for default AWS credentials (e.g. an IAM role) for S3 when no keys are configured
+
+.. _v5.0.2-tools:
+
+5.0.2 (tools)
+=============
+
+* *Release: 17 December 2026*
+
+* **Features:**
+
+  * Added support for default AWS credentials (e.g. an IAM role) for S3 and Amazon SES when no keys are configured
+
+.. _v5.0.8-backend:
+
+5.0.8 (backend)
+===============
+
+* *Release: 16 December 2026*
+
+* **Bugfixes:**
+
+  * No visible changes to users
+
+.. _v5.0.1-tools:
+
+5.0.1 (tools)
+=============
+
+* *Release: 16 December 2026*
+
+* **Security:**
+
+  * Fixed vulnerability CVE-2026-111497
+  * Fixed vulnerability CVE-2026-115557
+  * Fixed vulnerability CVE-2026-58016
+  * Fixed vulnerability CVE-2026-4738
+  * Fixed vulnerability GHSA-vvf4-9x63-8xvv
+
+.. _v5.0.7-backend:
+
+5.0.7 (backend)
+===============
+
+* *Release: 15 December 2026*
+
+* **Bugfixes:**
+
+  * No visible changes to users
+
+.. _v5.0.6-backend:
+
+5.0.6 (backend)
+===============
+
+* *Release: 8 December 2026*
+
+* **Bugfixes:**
+
+  * Fixed publishing patch updates to older Document Template minor versions
+
+.. _v5.0.4-frontend:
+
+5.0.4 (frontend)
+================
+
+* *Release: 7 December 2026*
+
+* **Bugfixes:**
+
+  * Fixed publishing a new version of an older Document Template from the editor
+
+.. _v5.0.5-backend:
+
+5.0.5 (backend)
+===============
+
+* *Release: 7 December 2026*
+
+* **Bugfixes:**
+
+  * Fixed publishing a new version of an older Document Template from the editor
+
+.. _v5.0.3-frontend:
+
+5.0.3 (frontend)
+================
+
+* *Release: 4 December 2026*
+
+* **Bugfixes:**
+
+  * No visible changes to users
+
+.. _v5.0.4-backend:
+
+5.0.4 (backend)
+===============
+
+* *Release: 16 November 2026*
+
+* **Bugfixes:**
+
+  * Fixed CPU spikes while editing Knowledge Models
+
+.. _v5.0.3-backend:
+
+5.0.3 (backend)
+===============
+
+* *Release: 13 November 2026*
+
+* **Bugfixes:**
+
+  * Fixed memory and CPU spikes while building Knowledge Models
 
 .. _v5.0.2-frontend:
 
@@ -63,6 +354,28 @@ Changelog
   * Fixed unreadable search buttons in the Document Template Editor in dark mode
   * Fixed List of Items borders in dark mode
   * Fixed horizontal rule spacing in Markdown
+
+.. _v5.0.2-backend:
+
+5.0.2 (backend)
+===============
+
+* *Release: 11 November 2026*
+
+* **Bugfixes:**
+
+  * No visible changes to users
+
+.. _v5.0.1-backend:
+
+5.0.1 (backend)
+===============
+
+* *Release: 10 November 2026*
+
+* **Bugfixes:**
+
+  * Fixed growing memory usage
 
 .. _v5.0:
 
