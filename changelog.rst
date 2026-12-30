@@ -1,6 +1,37 @@
 Changelog
 *********
 
+.. _v5.1.5-tools:
+
+5.1.5 (tools)
+=============
+
+* *Release: 27 December 2026*
+
+* **Features:**
+
+  * Added support for approved Lua filters in Document Templates
+
+* **Bugfixes:**
+
+  * Fixed Excel values starting with ``=`` being interpreted as formulas by default. Use the ``formula`` subtype for calculations
+
+.. _v5.1.4-tools:
+
+5.1.4 (tools)
+=============
+
+* *Release: 26 December 2026*
+
+* **Bugfixes:**
+
+  * Excluded test contexts and generated files from new Template Development Kit projects by default
+  * Limited document generation to five minutes by default. Self-hosted instances can adjust the worker timeout
+
+* **Security:**
+
+  * Security improvements and hardening
+
 .. _v5.1.3-tools:
 
 5.1.3 (tools)
@@ -162,6 +193,37 @@ Changelog
   * Fixed keyboard navigation in the Comments and Editor Notes panels and in mode switches
   * Fixed the empty translation message for Knowledge Models and Document Templates
   * Fixed long plugin descriptions displacing the Settings button
+
+.. _v5.0.5-tools:
+
+5.0.5 (tools)
+=============
+
+* *Release: 27 December 2026*
+
+* **Features:**
+
+  * Added support for approved Lua filters in Document Templates
+
+* **Bugfixes:**
+
+  * Fixed Excel values starting with ``=`` being interpreted as formulas by default. Use the ``formula`` subtype for calculations
+
+.. _v5.0.4-tools:
+
+5.0.4 (tools)
+=============
+
+* *Release: 26 December 2026*
+
+* **Bugfixes:**
+
+  * Excluded test contexts and generated files from new Template Development Kit projects by default
+  * Limited document generation to five minutes by default. Self-hosted instances can adjust the worker timeout
+
+* **Security:**
+
+  * Security improvements and hardening
 
 .. _v5.0.3-tools:
 
